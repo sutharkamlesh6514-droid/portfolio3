@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <rect width="600" height="750" fill="#F3EFE6"/>
+  <rect x="28" y="28" width="544" height="694" fill="none" stroke="#202020" stroke-opacity="0.2" stroke-width="1.2" stroke-dasharray="8 6"/>
+  <g fill="none" stroke="#89847D" stroke-opacity="0.55" stroke-width="1.6" stroke-linecap="round">
+    <path d="M165 255 Q 300 185 435 255"/>
+    <ellipse cx="300" cy="335" rx="74" ry="96"/>
+    <path d="M250 322 Q 268 312 284 322 M316 322 Q 332 312 350 322"/>
+    <path d="M300 336 L 296 364 Q 302 370 308 364"/>
+    <path d="M278 388 Q 300 400 322 388"/>
+    <path d="M228 430 Q 250 470 250 510 M372 430 Q 350 470 350 510"/>
+  </g>
+  <path d="M190 545 Q 300 532 410 542" fill="none" stroke="#E87532" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.7"/>
+  <g text-anchor="middle" font-family="ui-monospace, monospace">
+    <text x="300" y="592" font-size="12" letter-spacing="3" fill="#89847D">SKETCHBOOK PLATE 01 · PLACEHOLDER</text>
+    <text x="300" y="622" font-family="'Space Grotesk', system-ui, sans-serif" font-size="19" font-weight="600" fill="#202020">Portrait Study Slot</text>
+    <text x="300" y="648" font-size="11" fill="#89847D">Replace assets/art-slot-01.svg with real artwork</text>
+  </g>
+</svg>
