@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kamlesh Suthar — Creative Data Analyst Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Kamlesh Suthar R — Aspiring Data Analyst, BCA Student, and Artist (S.K Art Studio) in Surat, Gujarat, India. Where a handmade paper sketchbook meets data intelligence."
+  />
+  <meta
+    name="keywords"
+    content="Kamlesh Suthar, Data Analyst Portfolio, BCA, Surat, Excel, SQL, Python, Power BI, S.K Art Studio, Creative Data Analyst"
+  />
+  <meta name="author" content="Kamlesh Suthar R" />
+  <meta name="theme-color" content="#F3EFE6" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Kamlesh Suthar — Creative Data Analyst Portfolio" />
+  <meta
+    property="og:description"
+    content="Data Tells Stories. Creativity Draws Them. Aspiring Data Analyst based in Surat, Gujarat, India."
+  />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Typography: Space Grotesk + DM Sans + Caveat (signature) + Kalam (Devanagari) + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&family=Kalam:wght@700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Modular Stylesheets -->
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/intro.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/sketchbook.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Persistent Crumpled Handmade Paper Texture -->
+  <div class="paper-texture-layer" aria-hidden="true"></div>
+
+  <!-- Subtle Interactive Data-Sketch Ambient Canvas -->
+  <canvas id="ambient-sketch-canvas" class="ambient-sketch-canvas" aria-hidden="true"></canvas>
+
+  <!-- =====================================================================
+       CINEMATIC 3-FRAME SKETCHBOOK INTRO
+       Frame 1: Grey graphite pencil outline drawing
+       Frame 2: Colour wash + scribbled orange circle + खम्मा घणी सा!
+       Frame 3: Realistic curled 3D sketchbook page flip
+       ===================================================================== -->
+  <div id="intro-overlay" class="intro-overlay" aria-hidden="false" aria-label="Sketchbook introduction">
+    <div class="intro-reveal-shadow" aria-hidden="true"></div>
+
+    <div class="intro-controls">
+      <button type="button" id="intro-sound-btn" class="intro-sound-btn" aria-pressed="true" aria-label="Toggle intro sound">
+        <svg class="icon-sound-on" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+        <svg class="icon-sound-off" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="22" y1="9" x2="16" y2="15"/><line x1="16" y1="9" x2="22" y2="15"/></svg>
+        <span class="intro-sound-btn__label">Sound On</span>
+      </button>
+      <button type="button" id="intro-skip-btn" class="intro-skip">
+        <span>Skip Intro</span>
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </button>
+    </div>
+
+    <div class="intro-page">
+      <div class="intro-page__front">
+        <div class="intro-spine" aria-hidden="true"></div>
+        <div class="intro-page__edge" aria-hidden="true"></div>
+        <div class="intro-page__curl-shade" aria-hidden="true"></div>
+        <div class="intro-sketch-marks" aria-hidden="true"></div>
+
+        <!-- Subtle orange dry-brush edge streaks matching reference -->
+        <svg class="intro-edge-streaks" viewBox="0 0 220 90" aria-hidden="true">
+          <path d="M0 16 L 148 64 M0 30 L 182 78 M0 42 L 106 72" stroke="#E87532" stroke-width="5.5" stroke-linecap="round" opacity="0.62"/>
+          <path d="M0 54 L 84 82" stroke="#E87532" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="10 8" opacity="0.5"/>
+        </svg>
+
+        <!-- Minimal charcoal corner sketch doodles matching reference -->
+        <svg class="intro-corner-scribble intro-corner-scribble--tl" viewBox="0 0 50 50" aria-hidden="true">
+          <path d="M8 22 L 32 10 L 18 38 L 28 14" fill="none" stroke="#202020" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <svg class="intro-corner-scribble intro-corner-scribble--br" viewBox="0 0 50 50" aria-hidden="true">
+          <path d="M12 34 Q 26 12 40 24 T 14 40" fill="none" stroke="#202020" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+
+        <div class="intro-folio-label">Sketchbook · Folio 01</div>
+
+        <div class="intro-stage">
+          <div id="intro-character-slot" class="intro-character-wrap"></div>
+          <div class="intro-pencil-note">Sketching welcome note…</div>
+
+          <div class="intro-greeting">
+            <div class="intro-greeting__text">खम्मा घणी सा!</div>
+            <svg class="intro-greeting__underline" viewBox="0 0 220 14" aria-hidden="true">
+              <path pathLength="1" d="M4 10 Q 108 2 216 7" />
+            </svg>
+            <div class="intro-greeting__sub">Khamma Ghani Sa!</div>
+          </div>
+        </div>
+
+        <div class="intro-progress" aria-hidden="true">
+          <div class="intro-progress__fill"></div>
+        </div>
+      </div>
+
+      <div class="intro-page__back" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       STICKY NAVIGATION HEADER
+       ===================================================================== -->
+  <header id="site-header" class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-mark" aria-label="Kamlesh Suthar Portfolio — Home">
+        <span>KAMLESH SUTHAR</span>
+        <span class="brand-mark__slash">/</span>
+        <span class="brand-mark__sub">PORTFOLIO</span>
+      </a>
+
+      <nav class="nav-primary" aria-label="Primary navigation">
+        <ul class="nav-primary__list">
+          <li><a href="#home" class="nav-primary__link is-active">Home</a></li>
+          <li><a href="#about" class="nav-primary__link">About</a></li>
+          <li><a href="#skills" class="nav-primary__link">Skills</a></li>
+          <li><a href="#projects" class="nav-primary__link">Projects</a></li>
+          <li><a href="#creative" class="nav-primary__link">Creative Work</a></li>
+          <li><a href="#contact" class="nav-primary__link">Contact</a></li>
+        </ul>
+        <button type="button" class="nav-intro-btn" data-replay-intro aria-label="Watch intro animation again">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+          <span>Intro</span>
+        </button>
+      </nav>
+
+      <button
+        type="button"
+        id="menu-btn"
+        class="menu-btn"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-nav" class="mobile-nav" aria-hidden="true" aria-label="Mobile navigation">
+    <ul class="mobile-nav__list">
+      <li><a class="mobile-nav__link" href="#home">Home <span class="mobile-nav__idx">01</span></a></li>
+      <li><a class="mobile-nav__link" href="#about">About <span class="mobile-nav__idx">02</span></a></li>
+      <li><a class="mobile-nav__link" href="#skills">Skills <span class="mobile-nav__idx">03</span></a></li>
+      <li><a class="mobile-nav__link" href="#projects">Projects <span class="mobile-nav__idx">04</span></a></li>
+      <li><a class="mobile-nav__link" href="#education">Education <span class="mobile-nav__idx">05</span></a></li>
+      <li><a class="mobile-nav__link" href="#creative">Creative Work <span class="mobile-nav__idx">06</span></a></li>
+      <li><a class="mobile-nav__link" href="#contact">Contact <span class="mobile-nav__idx">07</span></a></li>
+    </ul>
+    <div class="mobile-nav__footer">
+      <button type="button" class="btn btn--secondary mobile-intro-btn" data-replay-intro>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+        <span>Watch Intro Again</span>
+      </button>
+      <div style="font-family:var(--font-mono);font-size:0.72rem;color:var(--graphite);">
+        Surat, Gujarat, India · sutharkamlesh6514@gmail.com
+      </div>
+    </div>
+  </div>
+
+  <!-- Sketchbook Right-Margin Progress Rail -->
+  <aside class="page-rail" aria-label="Page section indicator">
+    <a href="#home" class="page-rail__dot is-active" data-label="Home" aria-label="Home section"></a>
+    <a href="#about" class="page-rail__dot" data-label="About" aria-label="About section"></a>
+    <a href="#skills" class="page-rail__dot" data-label="Skills" aria-label="Skills section"></a>
+    <a href="#projects" class="page-rail__dot" data-label="Projects" aria-label="Projects section"></a>
+    <a href="#education" class="page-rail__dot" data-label="Education" aria-label="Education section"></a>
+    <a href="#creative" class="page-rail__dot" data-label="Art Gallery" aria-label="Creative Work section"></a>
+    <a href="#contact" class="page-rail__dot" data-label="Contact" aria-label="Contact section"></a>
+  </aside>
+
+  <!-- =====================================================================
+       MAIN CONTENT
+       ===================================================================== -->
+  <main id="main-content">
+
+    <!-- 01 / HERO — EDITORIAL DATA INTELLIGENCE -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero__grid">
+          <div class="reveal">
+            <div class="hero__kicker">
+              <span class="hero__kicker-line" aria-hidden="true"></span>
+              <span class="hero__designation">ASPIRING DATA ANALYST | CREATIVE THINKER | ARTIST</span>
+            </div>
+
+            <h1 class="hero__title">
+              <span class="hero__title-row">DATA TELLS</span>
+              <span class="hero__title-row">STORIES<span class="hero__title-dot">.</span></span>
+              <span class="hero__title-row" style="margin-top:0.06em;">
+                <span class="ink-underline">CREATIVITY<svg viewBox="0 0 260 18" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 13 Q 130 2 258 10"/></svg></span>
+              </span>
+              <span class="hero__title-row">DRAWS THEM<span class="hero__title-dot">.</span></span>
+            </h1>
+
+            <div class="hero__signature-row">
+              <span class="hero__signature">Kamlesh Suthar</span>
+              <span class="hero__origin-tag">BCA · 4th Sem · Surat, Gujarat</span>
+            </div>
+
+            <p class="hero__desc">
+              An aspiring Data Analyst with an artistic perspective, passionate about turning raw data into meaningful insights and transforming information into clear visual stories.
+            </p>
+
+            <div class="hero__actions">
+              <a href="#projects" class="btn btn--primary">
+                <span>Explore My Work</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+              <button type="button" class="btn btn--secondary" data-open-resume>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <span>Download Resume</span>
+              </button>
+            </div>
+
+            <div class="hero__meta-row">
+              <div class="hero__socials">
+                <a class="hero__social-link" href="https://github.com/sutharkamlesh6514-droid" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                  <span>GitHub</span>
+                </a>
+                <a class="hero__social-link" href="https://www.linkedin.com/in/kamlesh-suthar-531077397" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                  <span>LinkedIn</span>
+                </a>
+              </div>
+              <span class="hero__location-note">Surat, Gujarat, India</span>
+            </div>
+          </div>
+
+          <div class="hero__visual reveal reveal-delay-2">
+            <div class="sketch-plate">
+              <div class="sketch-tape sketch-tape--tl" aria-hidden="true"></div>
+              <div class="sketch-tape sketch-tape--br" aria-hidden="true"></div>
+
+              <div class="sketch-plate__header">
+                <span class="sketch-plate__title">Fig. 01 — Sketch × Signal</span>
+                <span class="sketch-plate__badge">interactive</span>
+              </div>
+
+              <div id="hero-art-frame" class="hero-art-frame"></div>
+
+              <div class="sketch-plate__footer">
+                <span id="hero-sketch-status">Hover nodes to trace workflow</span>
+                <span>Concept Sketch</span>
+              </div>
+            </div>
+
+            <div class="hero__annotation" aria-hidden="true">
+              <span>↗ data + handmade eye</span>
+            </div>
+          </div>
+        </div>
+
+        <a href="#about" class="hero__scroll-cue">
+          <span>Scroll sketchbook</span>
+          <span class="hero__scroll-stem" aria-hidden="true"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 02 / ABOUT ME -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="section-index">
+              <span class="section-index__num">01</span>
+              <span class="section-index__rule" aria-hidden="true"></span>
+              <span>About Me</span>
+            </div>
+            <h2 class="section-title">Analytical Rigor Meets an Artist’s Eye</h2>
+          </div>
+          <p class="section-lead">
+            A calm introduction to where I am studying, what I am building in Data Analytics, and how sketching shapes the way I communicate.
+          </p>
+        </div>
+
+        <div class="about-spread">
+          <div class="about-left reveal">
+            <div class="about-notebook-card">
+              <div class="sketch-tape sketch-tape--tl" aria-hidden="true"></div>
+              <ul id="about-facts" class="about-fact-list"></ul>
+            </div>
+            <div class="about-margin-note">
+              <span>“Khamma Ghani” — rooted in warmth &amp; craft</span>
+            </div>
+          </div>
+
+          <div class="reveal reveal-delay-1">
+            <div id="about-prose" class="about-prose"></div>
+            <blockquote id="about-quote" class="about-quote"></blockquote>
+            <div id="about-pillars" class="about-pillars"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / SKILLS WORKBENCH -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="section-index">
+              <span class="section-index__num">02</span>
+              <span class="section-index__rule" aria-hidden="true"></span>
+              <span>Technical Toolkit</span>
+            </div>
+            <h2 class="section-title">Tools I Practice &amp; Grow Every Day</h2>
+          </div>
+          <p class="section-lead">
+            No inflated proficiency bars or guessed percentages. Select any tool to inspect active focus areas alongside concepts I am currently learning.
+          </p>
+        </div>
+
+        <div class="skills-legend reveal">
+          <span class="legend-item">
+            <span class="legend-swatch legend-swatch--active" aria-hidden="true"></span>
+            Practicing / Can Demonstrate
+          </span>
+          <span class="legend-item">
+            <span class="legend-swatch legend-swatch--learning" aria-hidden="true"></span>
+            Currently Learning &amp; Deepening
+          </span>
+        </div>
+
+        <div class="skills-workbench reveal reveal-delay-1">
+          <div id="skill-tabs" class="skill-tabs" role="tablist" aria-label="Technical skills"></div>
+          <div id="skill-preview" class="skill-preview" role="tabpanel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / DATA ANALYTICS PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="section-index">
+              <span class="section-index__num">03</span>
+              <span class="section-index__rule" aria-hidden="true"></span>
+              <span>Data Analytics Projects</span>
+            </div>
+            <h2 class="section-title">Case Study Workbench</h2>
+          </div>
+          <p class="section-lead">
+            Structured to showcase business problems, data cleaning steps, methodology, dashboards, and verified outcomes as real datasets are published.
+          </p>
+        </div>
+
+        <div class="projects-notice reveal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C95B1E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:2px;" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          <div>
+            <strong>Honesty Note:</strong> These entries are intentionally labelled as <strong>Placeholder Templates</strong>. No completed business metrics, client results, or fake dashboard numbers are invented here — click any slot to inspect the full case-study structure ready for real GitHub projects.
+          </div>
+        </div>
+
+        <div id="projects-filter" class="filter-strip reveal" role="group" aria-label="Filter projects by tool"></div>
+        <div id="projects-grid" class="projects-grid reveal reveal-delay-1"></div>
+      </div>
+    </section>
+
+    <!-- 05 / EDUCATION & CERTIFICATIONS -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="section-index">
+              <span class="section-index__num">04</span>
+              <span class="section-index__rule" aria-hidden="true"></span>
+              <span>Education &amp; Growth</span>
+            </div>
+            <h2 class="section-title">Learning Timeline</h2>
+          </div>
+          <p class="section-lead">
+            Strictly verified milestones without fabricated dates, unconfirmed institutions, or placeholder certificates presented as earned.
+          </p>
+        </div>
+
+        <div class="edu-layout">
+          <div id="edu-timeline" class="sketch-timeline reveal"></div>
+
+          <aside class="cert-slot-panel reveal reveal-delay-1">
+            <span class="mono-label">Certifications Log</span>
+            <h3 style="margin-top:0.35rem;">Verified Credentials Shelf</h3>
+            <p style="font-size:0.9rem;color:var(--ink-muted);margin-top:0.4rem;">
+              Reserved for official certificates as they are earned — complete with issuing body and verification links.
+            </p>
+            <ul id="cert-slots" class="cert-slot-list"></ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 / CREATIVE WORK — INTERACTIVE DIGITAL SKETCHBOOK -->
+    <section id="creative" class="section">
+      <div class="container">
+        <div class="sketchbook-section-intro reveal">
+          <div class="section-index">
+            <span class="section-index__num">05</span>
+            <span class="section-index__rule" aria-hidden="true"></span>
+            <span>Creative Work</span>
+          </div>
+          <h2 class="sketchbook-section-heading">Pages From My Sketchbook.</h2>
+          <p class="sketchbook-section-lead">
+            Two collections. One creative mind. A glimpse into my artistic journey.
+          </p>
+        </div>
+
+        <div class="sketchbook-studio-bar reveal">
+          <div class="gallery-brand-mark">
+            <span class="gallery-brand-mark__studio">S.K Art Studio</span>
+            <span class="mono-label">Original Hand-Drawn Artworks · Click Either Notebook To Flip Open</span>
+          </div>
+          <a href="https://instagram.com/s.k_artstudio14" target="_blank" rel="noopener noreferrer" class="btn btn--secondary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            <span>@s.k_artstudio14 ↗</span>
+          </a>
+        </div>
+
+        <!-- Two physical notebook covers side by side -->
+        <div id="notebook-shelf" class="notebook-shelf reveal reveal-delay-1"></div>
+        <p id="notebook-shelf-hint" class="notebook-shelf-hint reveal reveal-delay-2">
+          Pick a sketchbook to open &amp; flip pages manually ↺
+        </p>
+
+        <!-- Open two-page sketchbook viewer (hidden until a notebook is clicked) -->
+        <div id="sketchbook-stage" class="sketchbook-stage" aria-hidden="true">
+          <div class="sketchbook-topbar">
+            <div class="sketchbook-active-meta">
+              <span id="sketchbook-active-num" class="mono-label">SKETCHBOOK / 01</span>
+              <span id="sketchbook-active-title" class="sketchbook-active-title">ANIME</span>
+            </div>
+            <button type="button" id="sketchbook-close-btn" class="btn btn--secondary">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+              <span>Close Notebook</span>
+            </button>
+          </div>
+
+          <div id="open-book" class="open-book" role="region" aria-label="Open sketchbook pages">
+            <div class="book-page-left">
+              <div id="book-left-content" class="book-page-left__content" style="display:flex;flex-direction:column;justify-content:space-between;height:100%;"></div>
+            </div>
+
+            <div class="book-page-right">
+              <div id="book-art-frame" class="book-art-frame" title="Click artwork to zoom"></div>
+            </div>
+
+            <div class="page-turn-leaf" aria-hidden="true"></div>
+          </div>
+
+          <div class="sketchbook-controls">
+            <button type="button" id="sketchbook-prev-btn" class="sketchbook-nav-btn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+              <span>Previous Page</span>
+            </button>
+
+            <div class="sketchbook-counter-box">
+              <div id="sketchbook-dots" class="sketchbook-dots" aria-hidden="true"></div>
+              <span id="sketchbook-counter">01 / 04</span>
+            </div>
+
+            <button type="button" id="sketchbook-next-btn" class="sketchbook-nav-btn">
+              <span>Next Page</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+
+          <div class="swipe-hint">Swipe left or right to flip pages</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 / CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="reveal">
+            <div class="section-index">
+              <span class="section-index__num">06</span>
+              <span class="section-index__rule" aria-hidden="true"></span>
+              <span>Get In Touch</span>
+            </div>
+            <h2 class="contact-title">
+              LET'S TURN IDEAS INTO <span class="ink-underline">INSIGHTS<svg viewBox="0 0 240 16" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 11 Q 120 2 238 9"/></svg></span>.
+            </h2>
+            <p style="font-size:var(--fs-body-lg);color:var(--ink-soft);max-width:46ch;">
+              Open to internships, entry-level Data Analytics conversations, collaborative learning projects, and creative visual work.
+            </p>
+
+            <div class="contact-channels">
+              <div class="contact-channel">
+                <div class="contact-channel__left">
+                  <div class="contact-channel__icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  </div>
+                  <div>
+                    <div class="contact-channel__label">Email</div>
+                    <a class="contact-channel__val" href="mailto:sutharkamlesh6514@gmail.com">sutharkamlesh6514@gmail.com</a>
+                  </div>
+                </div>
+                <button type="button" id="copy-email-btn" class="contact-copy-btn">Copy</button>
+              </div>
+
+              <a class="contact-channel" href="https://www.linkedin.com/in/kamlesh-suthar-531077397" target="_blank" rel="noopener noreferrer">
+                <div class="contact-channel__left">
+                  <div class="contact-channel__icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                  </div>
+                  <div>
+                    <div class="contact-channel__label">LinkedIn</div>
+                    <div class="contact-channel__val">kamlesh-suthar-531077397</div>
+                  </div>
+                </div>
+                <span class="mono-label">↗</span>
+              </a>
+
+              <a class="contact-channel" href="https://github.com/sutharkamlesh6514-droid" target="_blank" rel="noopener noreferrer">
+                <div class="contact-channel__left">
+                  <div class="contact-channel__icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                  </div>
+                  <div>
+                    <div class="contact-channel__label">GitHub</div>
+                    <div class="contact-channel__val">sutharkamlesh6514-droid</div>
+                  </div>
+                </div>
+                <span class="mono-label">↗</span>
+              </a>
+
+              <a class="contact-channel" href="https://instagram.com/s.k_artstudio14" target="_blank" rel="noopener noreferrer">
+                <div class="contact-channel__left">
+                  <div class="contact-channel__icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                  </div>
+                  <div>
+                    <div class="contact-channel__label">Artist Instagram · S.K Art Studio</div>
+                    <div class="contact-channel__val">@s.k_artstudio14</div>
+                  </div>
+                </div>
+                <span class="mono-label">↗</span>
+              </a>
+            </div>
+
+            <div class="contact-signature">
+              <div class="contact-signature__label">Warm regards from Surat,</div>
+              <div class="contact-signature__name">Kamlesh Suthar</div>
+              <svg class="contact-signature__flourish" viewBox="0 0 160 16" aria-hidden="true">
+                <path d="M2 10 Q 72 2 154 9" fill="none" stroke="#E87532" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="contact-form-sheet reveal reveal-delay-1">
+            <div class="sketch-tape sketch-tape--tl" aria-hidden="true"></div>
+            <div class="mono-label" style="margin-bottom:1.1rem;">Send a Note</div>
+
+            <form id="contact-form" novalidate>
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="c-name">Your Name</label>
+                  <input id="c-name" type="text" placeholder="Enter your name" autocomplete="name" required />
+                  <span id="err-c-name" class="field-error" role="alert"></span>
+                </div>
+                <div class="field">
+                  <label for="c-email">Email Address</label>
+                  <input id="c-email" type="email" placeholder="you@example.com" autocomplete="email" required />
+                  <span id="err-c-email" class="field-error" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="c-subject">Subject</label>
+                <input id="c-subject" type="text" placeholder="Data Analytics inquiry, collaboration, or hello" required />
+                <span id="err-c-subject" class="field-error" role="alert"></span>
+              </div>
+
+              <div class="field">
+                <label for="c-message">Message</label>
+                <textarea id="c-message" placeholder="Write your message here..." required></textarea>
+                <span id="err-c-message" class="field-error" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn--primary" style="width:100%;">
+                <span>Validate &amp; Prepare Message</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+
+              <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-copy">
+        © <span id="current-year"></span> Kamlesh Suthar R · Handmade Sketchbook × Data Intelligence
+      </div>
+      <div class="footer-actions">
+        <button type="button" id="replay-intro-btn" class="footer-btn" data-replay-intro>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+          <span>Replay Intro</span>
+        </button>
+        <a href="#home" class="footer-btn">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       PROJECT DOSSIER DRAWER
+       ===================================================================== -->
+  <div id="dossier-backdrop" class="dossier-backdrop" aria-hidden="true"></div>
+  <aside id="dossier-drawer" class="dossier-drawer" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Project case study details">
+    <div class="dossier-head">
+      <span class="mono-label">Project Case Study Dossier</span>
+      <button type="button" id="dossier-close" class="dossier-close" aria-label="Close project details">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+    <div id="dossier-content" class="dossier-scroll"></div>
+  </aside>
+
+  <!-- ARTWORK LIGHTBOX MODAL -->
+  <div id="art-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Artwork preview">
+    <div class="modal-sheet">
+      <div id="art-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- VERIFIED RESUME PREVIEW MODAL -->
+  <div id="resume-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Resume preview">
+    <div class="modal-sheet">
+      <div id="resume-body" class="resume-sheet"></div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Scripts (deferred, works seamlessly over both file:// and http://) -->
+  <script src="js/data.js"></script>
+  <script src="js/visuals.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/sketch-character.js"></script>
+  <script src="js/sketchbook.js"></script>
+  <script src="js/interactions.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
