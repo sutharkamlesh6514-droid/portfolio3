@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <rect width="600" height="750" fill="#F3EFE6"/>
+  <rect x="28" y="28" width="544" height="694" fill="none" stroke="#202020" stroke-opacity="0.2" stroke-width="1.2" stroke-dasharray="8 6"/>
+  <g fill="none" stroke="#202020" stroke-opacity="0.35" stroke-width="1.5" stroke-linecap="round">
+    <rect x="170" y="230" width="260" height="190" rx="2"/>
+    <line x1="170" y1="270" x2="430" y2="270"/>
+    <path d="M195 385 Q 250 325 300 355 T 405 310" stroke="#E87532" stroke-width="2.2" stroke-opacity="0.72"/>
+    <path d="M195 455 Q 300 438 405 458"/>
+  </g>
+  <g text-anchor="middle" font-family="ui-monospace, monospace">
+    <text x="300" y="592" font-size="12" letter-spacing="3" fill="#89847D">SKETCHBOOK PLATE 04 · PLACEHOLDER</text>
+    <text x="300" y="622" font-family="'Space Grotesk', system-ui, sans-serif" font-size="19" font-weight="600" fill="#202020">Illustration / Ink Slot</text>
+    <text x="300" y="648" font-size="11" fill="#89847D">Replace assets/art-slot-04.svg with real artwork</text>
+  </g>
+</svg>
